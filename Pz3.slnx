@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Pz3/Pz3.vcxproj" Id="8296770e-4b1c-4548-b716-34f3629ab268" />
+  <Project Path="Pz3Task2/Pz3Task2.vcxproj" Id="d99b696d-11aa-4051-83d3-8a70a14c3fc9" />
+  <Project Path="Pz3Task3/Pz3Task3.vcxproj" Id="ffb204b5-35c7-4a11-b4dc-f72373650a58" />
+</Solution>
